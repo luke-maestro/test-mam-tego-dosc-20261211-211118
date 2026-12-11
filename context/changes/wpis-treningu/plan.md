@@ -59,6 +59,11 @@ Jedna faza: kod sumy, test, starter i jego wpis w `CLAUDE.md`.
 
 > Append-only. One entry per departure from the plan, written in the same commit as the phase. See `references/progress-format.md`.
 
+- **PC1 (Phase 1)**: Plik src/odpowiedz.js jest już na gałęzi z commitu 35376b5 i zostaje bez zmian (C5)
+  - **Why**: Gałąź wpis-treningu ma wcześniejszy commit, którego plan nie obejmuje
+  - **Criteria**: C5
+  - **Files**: `src/odpowiedz.js`
+
 ## Progress
 
 > Convention: `- [ ]` pending, `- [x]` done. Append ` — <commit sha>` when a step lands. Do not rename step titles.
@@ -67,6 +72,6 @@ Jedna faza: kod sumy, test, starter i jego wpis w `CLAUDE.md`.
 
 #### Automated
 
-- [ ] 1.1 Suma w stronie i test
-- [ ] 1.2 Starter sprawdzenia na żywo suma
-- [ ] 1.3 Plik odpowiedz.js bez zmian
+- [x] 1.1 Suma w stronie i test
+- [x] 1.2 Starter sprawdzenia na żywo suma
+- [x] 1.3 Plik odpowiedz.js bez zmian
