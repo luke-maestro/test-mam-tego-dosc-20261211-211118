@@ -78,3 +78,7 @@ archived_at: null
   - Rekomendacja: zostawić `Zakres testów: bez ekranów` — kawałek dodaje jedną linię tekstu pod listą, a PRD wskazuje test bez przeglądarki.
   - Pytanie: czy zostawić sprawdzanie sumy bez testu w przeglądarce?
   - Odpowiedź do zatwierdzenia: „tak” przyjmuje rekomendację
+
+## Zatrzymania autopilota
+
+- czas: 2026-12-11 21:15 · krok: implement · powód: odmowa uprawnień: Bash: sed -i 's/^status: new/status: planned/; s/^updated: .*/updated: 2026-12-11/' context/changes/wpis-treningu/change.md; git add context/changes/wpis-treningu/plan.md context/changes/wpis-treningu/change.md; git status --short · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
