@@ -1,7 +1,7 @@
 ---
 change_id: wpis-treningu
 title: Suma minut pod listą treningów
-status: implemented
+status: impl_reviewed
 created: 2026-12-11
 updated: 2026-12-11
 archived_at: null
@@ -82,3 +82,11 @@ archived_at: null
 ## Zatrzymania autopilota
 
 - czas: 2026-12-11 21:15 · krok: implement · powód: odmowa uprawnień: Bash: sed -i 's/^status: new/status: planned/; s/^updated: .*/updated: 2026-12-11/' context/changes/wpis-treningu/change.md; git add context/changes/wpis-treningu/plan.md context/changes/wpis-treningu/change.md; git status --short · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
+
+## Decyzje triage
+
+### context/changes/wpis-treningu/reviews/impl-review.md
+
+- F1 — brak reguły: nagłówek czasu procesora może nie działać w Workerze na Cloudflare (OBSERVATION, src/odpowiedz.js:3): AUTO-SKIP (przypadek szczególny): Hipoteza niesprawdzona na Cloudflare, a kod pochodzi z commitu 35376b5, który człowiek kazał zostawić (C5, „nie przerabiaj”). Poprawka wymagałaby zmiany `src/odpowiedz.js` albo `wrangler.toml` poza zakresem tej zmiany, a zwykłe sprawdzenie `suma.js` na adresie wersji bez włączenia i tak pokaże, czy `/` odpowiada 200.
+- F2 — suma.js: mylący powód przy statusie 200 bez sumy (OBSERVATION, narzedzia/suma.js:25-27): AUTO-SKIP (styl): Chodzi tylko o treść powodu w pliku wyniku, a status i wynik „nie przeszło” są poprawne, więc to opis, nie błąd.
+- F3 — brak reguły: suma dla minut nieliczbowych (OBSERVATION, src/index.js:11): AUTO-SKIP (przypadek szczególny): Lista `TRENINGI` to stała w kodzie z liczbami, więc minuty nieliczbowe nie zdarzą się przy normalnym używaniu, a intencja i „Chroni przed” nie mają takiego przypadku.
