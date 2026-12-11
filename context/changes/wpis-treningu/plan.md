@@ -72,6 +72,6 @@ Jedna faza: kod sumy, test, starter i jego wpis w `CLAUDE.md`.
 
 #### Automated
 
-- [x] 1.1 Suma w stronie i test
-- [x] 1.2 Starter sprawdzenia na żywo suma
-- [x] 1.3 Plik odpowiedz.js bez zmian
+- [x] 1.1 Suma w stronie i test — 0842322
+- [x] 1.2 Starter sprawdzenia na żywo suma — 0842322
+- [x] 1.3 Plik odpowiedz.js bez zmian — 0842322
